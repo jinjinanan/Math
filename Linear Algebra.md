@@ -57,4 +57,24 @@ $$A_{ij} = (-1)^{i+j} \cdot M_{ij}$$
 
 # 矩阵及其运算
 
+## 常见的矩阵
 
+1. 行数与列数相等的矩阵， 行数和列数都等于n
+
+$$A_n$$
+
+2. 行矩阵 或 行向量
+
+$$A = \begin{bmatrix} a_{11} & a_{12} & \dots & a_{1n} \end{bmatrix}$$
+
+3. 列向量
+
+$$A = \begin{bmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{m1} \end{bmatrix}$$
+
+4. 同型矩阵 两个矩阵的行数和列数相等
+
+5. 元素全为0的矩阵 不同型的0型矩阵 是不想等的
+
+6. n阶单位阵
+
+$$E_2 = \begin{vmatrix} 1 & 0 \\ 0 & 1 \end{vmatrix}, \quad E_3 = \begin{vmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{vmatrix}$$
