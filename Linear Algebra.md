@@ -78,3 +78,61 @@ $$A = \begin{bmatrix} a_{11} \\ a_{21} \\ \vdots \\ a_{m1} \end{bmatrix}$$
 6. n阶单位阵
 
 $$E_2 = \begin{vmatrix} 1 & 0 \\ 0 & 1 \end{vmatrix}, \quad E_3 = \begin{vmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{vmatrix}$$
+
+# Matrix operations
+
+commutative law
+
+$$ A + B = B + A $$ 
+
+associative law
+
+$$ ( A + B ) + A = A + ( B  + A ) $$
+
+scalar multiplication of matrices
+
+$$k \cdot A = \begin{bmatrix} k \cdot a & k \cdot b \\ k \cdot c & k \cdot d \end{bmatrix}$$
+
+matrix multiplication
+
+Matrix multiplication does not satisfy the commutative law.
+矩阵乘法可以使用的运算律
+结合律  
+
+$(AB)C = A(BC)$
+
+$$(\lambda A)B = A(\lambda B) = \lambda (AB)$$
+
+分配律 
+
+$A(B + C) = AB + AC$
+
+$(B + C)A = BA + CA$
+
+单位矩阵E 相当于数乘积中的 1 与任何矩阵相乘还是矩阵本身
+
+$$ E_m A_{m \times n} = A_{m \times n} \\
+A_{m \times n} \cdot E_n = A_{m \times n} $$
+
+$$\Lambda = \begin{pmatrix} \lambda & & \\ & \lambda & \\ & & \ddots & \\ & & & \lambda \end{pmatrix}$$
+
+数量阵
+
+$$\Lambda_n \cdot A_n = (\lambda E) \cdot A_n $$
+$$= \lambda (E A_n)$$
+$$= \lambda A$$
+
+数量阵与任何同阶的方阵可以交换
+
+矩阵的幂运算
+
+$A^k A^m = A^{k+m}$
+
+$(A^k)^m = A^{km}$
+
+通常情况下
+
+$$ (AB)^k \neq A^k B^k $$
+
+只有当矩阵 $A$ 和 $B$ 满足可交换性（即 $AB = BA$）时，这个等式才成立。
+
