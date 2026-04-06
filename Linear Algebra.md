@@ -81,11 +81,11 @@ $$E_2 = \begin{vmatrix} 1 & 0 \\ 0 & 1 \end{vmatrix}, \quad E_3 = \begin{vmatrix
 
 # Matrix operations
 
-commutative law
+### commutative law
 
 $$ A + B = B + A $$ 
 
-associative law
+### associative law
 
 $$ ( A + B ) + A = A + ( B  + A ) $$
 
@@ -93,7 +93,7 @@ scalar multiplication of matrices
 
 $$k \cdot A = \begin{bmatrix} k \cdot a & k \cdot b \\ k \cdot c & k \cdot d \end{bmatrix}$$
 
-matrix multiplication
+### matrix multiplication
 
 Matrix multiplication does not satisfy the commutative law.
 矩阵乘法可以使用的运算律
@@ -111,12 +111,14 @@ $(B + C)A = BA + CA$
 
 单位矩阵E 相当于数乘积中的 1 与任何矩阵相乘还是矩阵本身
 
+$$E_3 = \begin{bmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{bmatrix}$$
+
 $$ E_m A_{m \times n} = A_{m \times n} \\
 A_{m \times n} \cdot E_n = A_{m \times n} $$
 
-$$\Lambda = \begin{pmatrix} \lambda & & \\ & \lambda & \\ & & \ddots & \\ & & & \lambda \end{pmatrix}$$
-
 数量阵
+
+$$\Lambda = \begin{pmatrix} \lambda & & \\ & \lambda & \\ & & \ddots & \\ & & & \lambda \end{pmatrix}$$
 
 $$\Lambda_n \cdot A_n = (\lambda E) \cdot A_n $$
 $$= \lambda (E A_n)$$
@@ -124,7 +126,7 @@ $$= \lambda A$$
 
 数量阵与任何同阶的方阵可以交换
 
-矩阵的幂运算
+### 矩阵的幂运算
 
 $A^k A^m = A^{k+m}$
 
@@ -135,4 +137,81 @@ $(A^k)^m = A^{km}$
 $$ (AB)^k \neq A^k B^k $$
 
 只有当矩阵 $A$ 和 $B$ 满足可交换性（即 $AB = BA$）时，这个等式才成立。
+
+若对于 $n$ 阶方阵 $A$，存在正整数 $k$，使得：
+
+### 幂零矩阵
+
+$$A^k = 0$$
+
+则称 $A$ 为幂零矩阵。
+
+$$
+\begin{pmatrix} 
+0 & * & * & \cdots & * \\ 
+\vdots & 0 & \ddots & \ddots & \vdots \\ 
+\vdots & & \ddots & \ddots & * \\ 
+\vdots & & & 0 & * \\ 
+0 & \cdots & \cdots & \cdots & 0 
+\end{pmatrix}^{n-1}_n = 
+\begin{pmatrix} 
+0 & \cdots & \cdots & 0 & * \\ 
+0 & \cdots & \cdots & 0 & 0 \\ 
+\vdots & & & \vdots & \vdots \\ 
+0 & \cdots & \cdots & 0 & 0 
+\end{pmatrix}
+$$
+
+$$
+\begin{pmatrix} 
+0 & * & * & \cdots & * \\ 
+\vdots & 0 & \ddots & \ddots & \vdots \\ 
+\vdots & & \ddots & \ddots & * \\ 
+\vdots & & & 0 & * \\ 
+0 & \cdots & \cdots & \cdots & 0 
+\end{pmatrix}^n_n = 
+\begin{pmatrix} 
+0 & \cdots & \cdots & 0 \\ 
+\vdots & & & \vdots \\ 
+\vdots & & & \vdots \\ 
+0 & \cdots & \cdots & 0 
+\end{pmatrix}
+$$
+
+### 求矩阵的n次方
+
+1. 归纳
+2. 列矩阵与行矩阵
+3. $$ A = B + kE,  B_n \neq 0 $$
+4. 相似对角化
+
+### 矩阵的转制
+
+1. $$ \quad (A^T)^T = A $$
+2. $$ \quad (A + B)^T = A^T + B^T $$
+3. $$ \quad (kA)^T = k \cdot A^T $$
+4. $$ \quad (AB)^T = B^T \cdot A^T $$
+
+特殊
+
+$$ \quad E^t = E $$
+
+对称矩阵
+
+ $$ A^t = A $$
+ 
+ 例如
+
+ $$ \begin{pmatrix} 1 & 3 \\ 3 & 1 \end{pmatrix} $$
+
+ 反对称矩阵
+
+  $$ A^t = -A $$
+
+  如
+
+$$ \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix} $$
+
+
+
 
