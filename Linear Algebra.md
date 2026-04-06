@@ -18,6 +18,33 @@ $$D = a_{11} \cdot a_{22} \cdot a_{33} \cdot \dots \cdot a_{nn} = \prod_{i=1}^{n
 5. 若行列式的某一行（或列）的元素都是两数之和，则可以拆分为两个行列式之和。
 6. 把行列式的某一行（或列）的 $k$ 倍加到另一行（或列）上，行列式的值不变。
 
+## 分块行列式
+
+$$D = \begin{vmatrix}
+a_{11} & \cdots & a_{1k} & & \\
+\vdots & & \vdots & & 0 \\
+a_{k1} & \cdots & a_{kk} & & \\
+c_{11} & \cdots & c_{1k} & b_{11} & \cdots & b_{1n} \\
+\vdots & & \vdots & \vdots & & \vdots \\
+c_{n1} & \cdots & c_{nk} & b_{n1} & \cdots & b_{nn}
+\end{vmatrix}$$
+
+$$D_1 = \det(a_{ij}) = \begin{vmatrix}
+a_{11} & \cdots & a_{1k} \\
+\vdots & & \vdots \\
+a_{k1} & \cdots & a_{kk}
+\end{vmatrix}$$
+
+$$D_2 = \det(b_{ij}) = \begin{vmatrix}
+b_{11} & \cdots & b_{1n} \\
+\vdots & & \vdots \\
+b_{n1} & \cdots & b_{nn}
+\end{vmatrix}$$
+
+$$ \quad D = D_1 D_2$$
+即
+$$|AB| = |A||B|$$
+
 ## minor 
 
 ### 行列式的展开公式
@@ -45,11 +72,18 @@ $$D_3 = \begin{vmatrix} 1 & 1 & 1 \\ x_1 & x_2 & x_3 \\ x_1^2 & x_2^2 & x_3^2 \e
 
 $$D_3 = (x_3 - x_1)(x_2 - x_1)(x_3 - x_2)$$
 
-### minor and cofactor releationship 
 
+### minor and cofactor 
+
+从余子式（Minor）开始在 $n$ 阶行列式中，划掉元素 $a_{ij}$ 所在的第 $i$ 行和第 $j$ 列，剩下的元素按原相对位置组成的 $n-1$ 阶行列式，称为元素 $a_{ij}$ 的余子式，记作 $M_{ij}$。
+
+代数余子式（记作 $A_{ij}$ 或 $C_{ij}$）就是在余子式前面加上一个由下标决定的符号：
+$$A_{ij} = (-1)^{i+j} M_{ij}$$
+
+余子式和代数余子式的关系
 $$A_{ij} = (-1)^{i+j} \cdot M_{ij}$$ 
 
-### 按行展开就行列式的规则
+### minor and cofactor releationship 
 
 1. 找零元素的行或列
 2. 零元素一样多 找边 (第一行(列)或最后一行(列))
@@ -211,6 +245,26 @@ $$ \quad E^t = E $$
   如
 
 $$ \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix} $$
+
+### 方阵的行列式
+
+由N 阶方阵 A的元素构成的行列式（各元素位置不变）称为方阵A的行列式 叫做 |A| 或 detA
+
+矩阵A 是一个数表
+|A| 是一个数
+
+$A_{mn}$ 矩阵行列数任意， 只有方阵才有行列式
+
+行列式的性质
+
+1. $|A^t| = |A|$
+
+2. $|kA| = k^n|A|$
+
+3. $|AB| = |A||B|$
+
+伴随矩阵
+
 
 
 
